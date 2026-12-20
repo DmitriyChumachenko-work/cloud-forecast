@@ -30,18 +30,18 @@ By default the program takes the two steps nearest to noon for each of the next 
 
 ## Does the forecast come true?
 
-Past forecasts were compared with the cloud cover reported for Sentinel-2 scenes over Kazakhstan: 2233 tiles on 29 dates from December 2025 to November 2026. A tile counts as clear with up to 30% cloud.
+Past forecasts were compared with the cloud cover reported for Sentinel-2 scenes over Kazakhstan: 3157 tiles on 40 dates from December 2025 to November 2026. A tile counts as clear with up to 30% cloud.
 
 | Forecast issued | Forecast clear, was clear | Not forecast clear, was clear | AUC |
 |---|---|---|---|
-| 30 hours ahead | 78% (68-85) | 17% | 0.88 (0.84-0.92) |
-| 54 hours ahead | 74% (63-83) | 18% | 0.87 (0.82-0.91) |
-| 78 hours ahead | 69% (58-78) | 18% | 0.83 (0.77-0.88) |
+| 30 hours ahead | 78% (70-84) | 15% | 0.89 (0.86-0.92) |
+| 54 hours ahead | 75% (66-82) | 17% | 0.87 (0.84-0.90) |
+| 78 hours ahead | 72% (63-79) | 17% | 0.84 (0.80-0.88) |
 
-Without a forecast 37% of the tiles were clear, so the forecast about doubles the chance. The 95% interval is in brackets; it is computed by resampling whole days. May-September alone gives similar figures (77, 72 and 68%, with 44% clear in general).
+Without a forecast 37% of the tiles were clear. Clear forecasts come more often in clear months, so a fair baseline is 43-44%, the clear share of the same months: the forecast raises the chance about 1.7 times. It finds 70-73% of the clear tiles. The 95% interval is in brackets; it is computed by resampling whole days. May-September alone gives similar figures (77, 73 and 72%, with 46% clear in general).
 
-- Every ninth day was planned, 42 dates in all. The other 13 could not be loaded because the archive was busy; most of them are in July-October and after 6 November, so autumn is poorly covered.
-- The Sentinel-2 cloud mask makes mistakes too, mostly over snow.
+- Snow matters. On tiles with up to 10% snow the AUC is 0.93, 0.91 and 0.88 and 77-79% of the clear tiles are found. With more snow (497 tiles) it is 0.77, 0.77 and 0.73, and only about half are found. The Sentinel-2 cloud mask makes mistakes over snow too, so part of this may not be the forecast's fault.
+- Every ninth day was planned, 42 dates in all. 1 October and 3 December could not be loaded.
 - The probability from `--ensemble` has not been checked this way.
 
 ```
