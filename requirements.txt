@@ -1,0 +1,5 @@
+eccodes
+geopandas
+matplotlib
+numpy
+shapely>=2
