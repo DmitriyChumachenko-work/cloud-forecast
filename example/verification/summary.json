@@ -1,115 +1,115 @@
 {
   "all year": {
-    "dates": 29,
+    "dates": 40,
     "30 h": {
-      "tiles": 2233,
-      "clear_in_general_pct": 37.1,
-      "clear_when_forecast_clear_pct": 77.7,
-      "clear_when_not_pct": 16.5,
-      "clear_tiles_found_pct": 70.4,
-      "auc": 0.882,
-      "mean_error": 17.7,
-      "bias": 4.5,
+      "tiles": 3157,
+      "clear_in_general_pct": 36.6,
+      "clear_when_forecast_clear_pct": 78.0,
+      "clear_when_not_pct": 15.2,
+      "clear_tiles_found_pct": 72.6,
+      "auc": 0.891,
+      "mean_error": 16.8,
+      "bias": 3.7,
       "clear_when_forecast_clear_pct_ci": [
-        68.1,
-        84.703
+        70.4,
+        83.8
       ],
       "auc_ci": [
-        0.835,
+        0.857,
         0.918
       ]
     },
     "54 h": {
-      "tiles": 2233,
-      "clear_in_general_pct": 37.1,
-      "clear_when_forecast_clear_pct": 74.0,
-      "clear_when_not_pct": 17.5,
-      "clear_tiles_found_pct": 69.2,
-      "auc": 0.866,
-      "mean_error": 19.1,
+      "tiles": 3157,
+      "clear_in_general_pct": 36.6,
+      "clear_when_forecast_clear_pct": 74.8,
+      "clear_when_not_pct": 16.6,
+      "clear_tiles_found_pct": 70.3,
+      "auc": 0.874,
+      "mean_error": 18.4,
       "bias": 3.5,
       "clear_when_forecast_clear_pct_ci": [
-        63.4,
-        82.9
+        66.393,
+        81.8
       ],
       "auc_ci": [
-        0.816,
-        0.906
+        0.836,
+        0.904
       ]
     },
     "78 h": {
-      "tiles": 2233,
-      "clear_in_general_pct": 37.1,
-      "clear_when_forecast_clear_pct": 69.2,
-      "clear_when_not_pct": 17.7,
+      "tiles": 3157,
+      "clear_in_general_pct": 36.6,
+      "clear_when_forecast_clear_pct": 71.8,
+      "clear_when_not_pct": 17.0,
       "clear_tiles_found_pct": 70.2,
-      "auc": 0.831,
-      "mean_error": 21.9,
-      "bias": 1.7,
+      "auc": 0.842,
+      "mean_error": 20.8,
+      "bias": 2.6,
       "clear_when_forecast_clear_pct_ci": [
-        57.9,
-        78.4
+        62.698,
+        79.3
       ],
       "auc_ci": [
-        0.77,
+        0.796,
         0.879
       ]
     }
   },
   "May-September": {
-    "dates": 12,
+    "dates": 17,
     "30 h": {
-      "tiles": 959,
-      "clear_in_general_pct": 43.5,
-      "clear_when_forecast_clear_pct": 76.5,
-      "clear_when_not_pct": 15.1,
-      "clear_tiles_found_pct": 81.3,
-      "auc": 0.905,
-      "mean_error": 15.7,
+      "tiles": 1354,
+      "clear_in_general_pct": 45.6,
+      "clear_when_forecast_clear_pct": 76.7,
+      "clear_when_not_pct": 17.0,
+      "clear_tiles_found_pct": 80.6,
+      "auc": 0.896,
+      "mean_error": 16.1,
       "bias": -0.4,
       "clear_when_forecast_clear_pct_ci": [
-        62.79,
-        85.7
+        66.995,
+        84.5
       ],
       "auc_ci": [
-        0.856,
-        0.944
+        0.854,
+        0.93
       ]
     },
     "54 h": {
-      "tiles": 959,
-      "clear_in_general_pct": 43.5,
-      "clear_when_forecast_clear_pct": 72.1,
-      "clear_when_not_pct": 17.2,
-      "clear_tiles_found_pct": 79.4,
-      "auc": 0.879,
-      "mean_error": 17.4,
-      "bias": -2.6,
+      "tiles": 1354,
+      "clear_in_general_pct": 45.6,
+      "clear_when_forecast_clear_pct": 72.9,
+      "clear_when_not_pct": 19.8,
+      "clear_tiles_found_pct": 77.7,
+      "auc": 0.864,
+      "mean_error": 18.1,
+      "bias": -1.5,
       "clear_when_forecast_clear_pct_ci": [
-        55.8,
-        83.505
+        62.098,
+        82.305
       ],
       "auc_ci": [
-        0.814,
-        0.928
+        0.804,
+        0.908
       ]
     },
     "78 h": {
-      "tiles": 959,
-      "clear_in_general_pct": 43.5,
-      "clear_when_forecast_clear_pct": 68.0,
-      "clear_when_not_pct": 17.9,
-      "clear_tiles_found_pct": 79.9,
-      "auc": 0.831,
-      "mean_error": 21.4,
-      "bias": -4.8,
+      "tiles": 1354,
+      "clear_in_general_pct": 45.6,
+      "clear_when_forecast_clear_pct": 71.6,
+      "clear_when_not_pct": 19.9,
+      "clear_tiles_found_pct": 78.2,
+      "auc": 0.827,
+      "mean_error": 21.1,
+      "bias": -2.7,
       "clear_when_forecast_clear_pct_ci": [
-        50.297,
-        79.9
+        58.6,
+        81.2
       ],
       "auc_ci": [
-        0.758,
-        0.888
+        0.762,
+        0.883
       ]
     }
   }
