@@ -1,4 +1,4 @@
-eccodes
+eccodes>=2.42
 geopandas
 matplotlib
 numpy

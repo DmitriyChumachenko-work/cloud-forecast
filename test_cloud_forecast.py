@@ -93,6 +93,19 @@ class CloudForecast(unittest.TestCase):
         self.assertEqual(list(lons), [-180, -135, -90, -45, 0, 45, 90, 135])
         self.assertAlmostEqual(cloud[list(lats).index(45), list(lons).index(0)], 100 * 12 / 40, delta=0.1)
 
+    def test_new_grib2_encoding_of_cloud_cover(self):
+        # IFS cycle 50r2 (planned for 2027) gives cloud cover new parameter ids, in per cent instead of 0-1
+        for name, old, new in (("tcc", 164, 228164), ("lcc", 186, 3073), ("mcc", 187, 3074), ("hcc", 188, 3075)):
+            for param, scale in ((old, 1), (new, 100)):
+                handle = eccodes.codes_grib_new_from_samples("regular_ll_sfc_grib2")
+                eccodes.codes_set(handle, "paramId", param)
+                self.assertEqual(eccodes.codes_get(handle, "shortName"), name)
+                size = eccodes.codes_get_size(handle, "values")
+                eccodes.codes_set_values(handle, np.full(size, 0.4 * scale))
+                cloud = cf.decode(eccodes.codes_get_message(handle))[2]
+                eccodes.codes_release(handle)
+                self.assertAlmostEqual(float(cloud.mean()), 40, delta=0.1)
+
     def test_falls_back_to_previous_run_only_when_missing(self):
         def fake(path, byte_range=None):
             if path.startswith("20260102/12z"):
